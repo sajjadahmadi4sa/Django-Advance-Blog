@@ -51,7 +51,8 @@ INSTALLED_APPS = [
     "rest_framework_simplejwt",
     "mail_templated",
     "djoser",
-    'django-cors-headers',
+    "corsheaders",
+    'django_celery_beat',
 ]
 
 MIDDLEWARE = [
@@ -163,4 +164,8 @@ EMAIL_PORT = 25
 
 
 
-CORS_ALLOWED_ORIGINS = ["http//:127.0.01:5500",]
+CORS_ALLOWED_ORIGINS = [
+    "http://127.0.0.1:5500",
+]
+
+CELERY_BROKER_URL = "redis://redis:6379/1"
