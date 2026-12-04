@@ -1,0 +1,15 @@
+id: 01a23bd3-e150-7352-807a-083f032cef8f
+version: 1
+name: New Mock
+slug: new-mock-db6a9
+enableSession: true
+protocol: http
+port: 4500
+autoRestartOnChange: true
+logging:
+  level: verbose
+  showBody: true
+scenarios:
+  - name: default
+    path: ./default.js
+    default: true
